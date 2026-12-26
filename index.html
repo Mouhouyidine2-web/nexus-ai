@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUS_AI — Assistant IA Local & Hors-Ligne pour Android</title>
+  <style>
+    :root { --bg: #0f172a; --surface: #1e293b; --surface-light: #334155; --primary: #4fd1c5; --secondary: #63b3ed; --text: #f8fafc; --muted: #94a3b8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header { padding: 3.5rem 1.5rem 2.5rem; text-align: center; background: linear-gradient(180deg, #162238 0%, var(--bg) 100%); border-bottom: 1px solid var(--surface-light); }
+    .badge { display: inline-block; background: rgba(79,209,197,.15); color: var(--primary); border: 1px solid rgba(79,209,197,.35); padding: .25rem .75rem; border-radius: 999px; font-size: .85rem; font-weight: 600; margin-bottom: 1rem; }
+    h1 { font-size: clamp(2rem, 6vw, 3.2rem); font-weight: 800; margin-bottom: .75rem; }
+    h1 span { color: var(--primary); }
+    .subtitle { max-width: 640px; margin: 0 auto 2rem; color: var(--muted); }
+    .btn { display: inline-block; padding: .8rem 1.4rem; border-radius: 10px; text-decoration: none; font-weight: 600; margin: .25rem; }
+    .btn-primary { background: var(--primary); color: #0f172a; }
+    .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--surface-light); }
+    main { max-width: 960px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    section { margin-bottom: 2.5rem; }
+    h2 { font-size: 1.45rem; margin-bottom: 1rem; border-left: 4px solid var(--primary); padding-left: .75rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+    .card { background: var(--surface); border: 1px solid var(--surface-light); border-radius: 14px; padding: 1.25rem; }
+    .card h3 { color: var(--secondary); margin-bottom: .4rem; }
+    .card p { color: var(--muted); font-size: .92rem; }
+    code { background: #0b1120; color: var(--primary); padding: .2rem .45rem; border-radius: 6px; font-size: .88rem; }
+    footer { text-align: center; padding: 1.5rem; border-top: 1px solid var(--surface-light); color: var(--muted); font-size: .88rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">v0.5.0-beta • Android 9+ (minSdk 28)</div>
+    <h1><span>NEXUS</span>_AI</h1>
+    <p class="subtitle">Assistant personnel local et hors-ligne pour Android, optimisé pour 4 Go de RAM avec support GGUF via llama.cpp.</p>
+    <a class="btn btn-primary" href="#telechargement">Télécharger l'APK</a>
+    <a class="btn btn-secondary" href="#commandes">Commandes</a>
+  </header>
+  <main>
+    <section>
+      <h2>Nouveautés v0.5.0-beta</h2>
+      <div class="grid">
+        <div class="card"><h3>Migration SQLite sûre</h3><p>Passé en <code>DB_VERSION = 2</code> avec migration non destructive (<code>CREATE TABLE IF NOT EXISTS</code>) et index sur les conversations.</p></div>
+        <div class="card"><h3>Build CI sans PC</h3><p>Workflow GitHub Actions (<code>build-apk.yml</code>) prêt à générer <code>app-debug.apk</code>.</p></div>
+        <div class="card"><h3>Site vitrine inclus</h3><p>Page <code>index.html</code> prête pour GitHub Pages directement à la racine du dépôt.</p></div>
+      </div>
+    </section>
+    <section id="commandes">
+      <h2>Commandes rapides</h2>
+      <p><code>/diag</code> • <code>/mem [texte]</code> • <code>/trad [texte]</code> • <code>/code [spec]</code> • <code>/recherche [mot-clé]</code></p>
+    </section>
+    <section id="telechargement">
+      <h2>Installation</h2>
+      <p>Télécharge <code>app-debug.apk</code> depuis l'onglet <strong>Actions</strong> ou <strong>Releases</strong> de ton dépôt GitHub, installe-le, puis importe un modèle <code>.gguf</code> depuis le Dashboard.</p>
+    </section>
+  </main>
+  <footer>NEXUS_AI — Version 0.5.0-beta • Hébergé avec GitHub Pages</footer>
+</body>
+</html>
